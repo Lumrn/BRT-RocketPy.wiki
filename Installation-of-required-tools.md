@@ -2,6 +2,28 @@
 
 This guide covers installing all necessary tools to run simulations using BRT RocketPy.
 
+## Git
+
+Git is required for contributing to the project
+
+**On Windows**
+
+Option 1 (from web):
+
+Go to the Git downloads page and install the appropriate version for your computer: [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)
+
+Option 2 (from WinGet):
+
+If you have WinGet installed you can run this command in PowerShell or the CommandPrompt.
+
+`winget install --id Git.Git -e --source winget`
+
+For both options, once it has been installed reboot your computer and check if it has been successfully installed by running this command
+
+**Linux and macOS**
+
+Git comes preinstalled on both systems. On macOS you may still have to run the `git` command in your terminal, you may be asked to install it.
+
 ## Python
 
 RocketPy requires at least Python 3.9
